@@ -6,7 +6,7 @@
 
 将整个 `chatgpt-ecommerce-architect` 文件夹复制到 Codex 的 `skills` 目录，例如 Windows 的 `%USERPROFILE%\.codex\skills\chatgpt-ecommerce-architect`。重启或刷新技能列表后，可在请求中使用 `$chatgpt-ecommerce-architect`，也可直接描述对应任务让 Codex 自动匹配。
 
-GitHub 仓库安装时，下载仓库压缩包后解压，保持 `SKILL.md`、`references/` 和 `examples/` 的相对路径不变。
+GitHub 仓库安装时，下载仓库压缩包后解压，将解压出的根文件夹重命名为 `chatgpt-ecommerce-architect`，再复制到 Codex 的 `skills` 目录。保持 `SKILL.md`、`references/` 和 `examples/` 的相对路径不变。
 
 ## 文件结构
 
@@ -17,3 +17,4 @@ GitHub 仓库安装时，下载仓库压缩包后解压，保持 `SKILL.md`、`r
 ## 注意
 
 本技能不包含 Coupang 采集程序、浏览器插件、邮箱凭据或自动任务。安装技能不会连接账户，也不会修复竞品追踪采集故障。示例是架构设计样稿，不代表真实业务执行。
+
